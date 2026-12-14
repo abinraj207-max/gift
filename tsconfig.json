@@ -19,7 +19,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@birthday-config": ["./birthday.config.ts"]
     }
   },
   "include": [
